@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    background: black;
+}
+
+/* LUNA */
+
+#moonContainer {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.moon {
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, #fff 40%, #ddd 60%, #aaa 100%);
+    border-radius: 50%;
+    box-shadow: 0 0 60px white;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.moon:hover { transform: scale(1.1); }
+
+.moonText {
+    margin-top: 20px;
+    color: #ff99ff;
+}
+
+/* GALAXIA */
+
+.hidden { display: none; }
+
+#galaxyScene {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, #2a004f, #000);
+    overflow: hidden;
+}
+
+canvas {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+/* FRASES */
+
+.floatingText span {
+    position: absolute;
+    color: #ff66cc;
+    font-weight: bold;
+    animation: floatText 20s linear infinite;
+}
+
+@keyframes floatText {
+    from { transform: translateY(100vh); opacity: 0; }
+    to { transform: translateY(-100vh); opacity: 1; }
+}
+
+/* PREGUNTA */
+
+.question {
+    position: absolute;
+    top: 40%;
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    color: #ffccff;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#yesBtn {
+    background: #ff4da6;
+    color: white;
+}
+
+#noBtn {
+    background: #666;
+    color: white;
+}
+
+/* CARTA */
+
+.hiddenLetter {
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    justify-content: center;
+    align-items: center;
+}
+
+.paper {
+    background: white;
+    width: 85%;
+    max-width: 600px;
+    height: 80%;
+    padding: 30px;
+    border-radius: 15px;
+    overflow-y: auto;
+    box-shadow: 0 0 40px #ff66cc;
+    animation: popUp 1.5s ease;
+}
+
+.paper h1 {
+    text-align: center;
+    color: #ff4da6;
+}
+
+.paper p {
+    color: black;
+    line-height: 1.8;
+    white-space: pre-line;
+}
+
+@keyframes popUp {
+    from { transform: scale(0.5); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}

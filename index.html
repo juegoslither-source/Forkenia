@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kenia </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="music" loop>
+  <source src="photograph.mp3" type="audio/mpeg">
+</audio>
+
+<!-- LUNA -->
+<div id="moonContainer">
+    <div class="moon" id="moon"></div>
+    <div class="moonText">Haz click </div>
+</div>
+
+<!-- GALAXIA -->
+<div id="galaxyScene" class="hidden">
+    <canvas id="stars"></canvas>
+    <div class="floatingText" id="texts"></div>
+
+    <div class="question">
+        ¿Te gustaría que sea tu San Valentín?
+        <div class="buttons">
+            <button id="yesBtn"> Sí</button>
+            <button id="noBtn"> No</button>
+        </div>
+    </div>
+</div>
+
+<!-- CARTA -->
+<div id="letter" class="hiddenLetter">
+    <div class="paper">
+        <h1>KENIA </h1>
+        <p id="typedText"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
